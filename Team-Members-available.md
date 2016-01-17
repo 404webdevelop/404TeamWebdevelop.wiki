@@ -5,5 +5,5 @@
 |Yu Zuo|	2 pm - night | all day	|2 pm - 5 pm |all day |2 pm - night|
 |Edson|  ~||~|~|~|
 |Logan	|  ~||~|~|~|
-|Qiang Yu	|  ~||~|~|~|
+|Qiang Yu	|  All day| Morning| All day(except 3 pm to 6 pm)|All day(except 3pm to 6 pm)| All day(except 3pm to 6 pm)|
 |James|  ~||~|~|~|
