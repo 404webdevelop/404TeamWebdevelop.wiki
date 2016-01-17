@@ -12,3 +12,6 @@ Quick links for the most recent meetings.
 ## Group member schedule
 Quick links for the most recent meetings.
 - [schedule] (Team-Members-available)
+
+##LICENSE
+- [LICENSE] (LICENSE)
