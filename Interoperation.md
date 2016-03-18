@@ -13,6 +13,8 @@ so when we're sending requests to each other, we need to identify the local user
 
 To identify which user is making the remote request, we'll use a query parameter `remote`
 
-- For example, we'll send `GET http://yourhost/author/posts/?remote=http://ourhost/author/uuid` to get all posts on your server that our local user "uuid" can see.
+For example, we'll send
+- `GET http://yourhost/author/posts/?remote=http://ourhost/author/uuid`
+- to get all posts on your server that our local user "uuid" can see.
 
 Questions/you see a potential problem with this setup/further contact: please email `lglin {at} ualberta.ca` (I'll most likely be implementing this stuff on our end)
